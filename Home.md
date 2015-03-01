@@ -1,1 +1,1 @@
-Welcome to the laptop wiki!
+[[ Detailed installation instructions with video ]]
